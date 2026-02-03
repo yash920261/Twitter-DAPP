@@ -121,9 +121,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - MetaMask for wallet integration
 - web3.js for Ethereum JavaScript API
 
-## 📞 Support
-
-For support, email [your-email] or open an issue in the repository.
 
 ---
 **Note**: This is a demonstration project for educational purposes. Always test thoroughly before deploying to mainnet.
